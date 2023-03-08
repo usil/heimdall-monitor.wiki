@@ -1,3 +1,4 @@
+```
 var tokenInformation = await this.heimdallApiClient.tokenValidate(heimdallUserToken)
         if (tokenInformation.code === 200000 && tokenInformation.content.active === true) {
           console.debug("token was received in /default/callback and it is active, go to home");
@@ -22,3 +23,4 @@ var tokenInformation = await this.heimdallApiClient.tokenValidate(heimdallUserTo
             return;
           }
         } 
+```
